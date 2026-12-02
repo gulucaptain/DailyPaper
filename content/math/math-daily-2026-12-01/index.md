@@ -1,5 +1,5 @@
 ---
-title: "Math 每日速递 · 2026-12-01（补刊）"
+title: "Math 每日速递 · 2026-12-01"
 date: 2026-12-02T10:40:14+08:00
 description: "回溯补刊：精选 2 篇概率论与随机过程论文。"
 categories: ["Math"]
