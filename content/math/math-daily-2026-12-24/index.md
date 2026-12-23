@@ -13,7 +13,7 @@ tocopen: true
 
 ## 今日论文
 
-### Discrete-time weakly self-avoiding walk on {{< math >}}\mathbb{Z}{{< /math >}} has strictly monotone escape speed
+### Discrete-time weakly self-avoiding walk on {{< math >}}\mathbb{Z}{{< /math >}} has strictly monotone escape speed {#weakly-self-avoiding-walk}
 
 {{< paper-meta authors="Yucheng Liu" source="arXiv 预印本" date="2026-12-22 · v1" arxiv="2612.36170" fulltext="https://arxiv.org/html/2612.36170v1" fulltextLabel="全文 v1" directions="自相互作用随机游走、弱自回避" >}}
 
